@@ -1,2 +1,2 @@
-# rgsfootwearcollection
+# shoprgatelier
 Footwear Brand 
